@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gift Finder Quiz (Guided Mode) | JVGS Return Gifts Chennai</title>
+  <meta name="description" content="Answer a few quick questions to receive a tailored shortlist of suitable return gifts for your Chennai celebration.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body data-page="guided">
+  <!-- Accessibility Skip Link -->
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <!-- Shared Header -->
+  <header id="site-header" class="site-header"></header>
+
+  <!-- Main Content -->
+  <main id="main-content" class="main-content" style="padding-top: var(--space-8);">
+    <div class="container">
+
+      <!-- Quiz Application Container (Dynamically rendered one-question-per-screen by app.js) -->
+      <div id="quiz-container" class="quiz-wrapper">
+        <div class="data-loading-box">
+          <div class="loading-spinner"></div>
+          <p>Loading Gift Finder questionnaire...</p>
+        </div>
+      </div>
+
+    </div>
+  </main>
+
+  <!-- Shared Footer -->
+  <footer id="site-footer" class="site-footer"></footer>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

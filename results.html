@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Your Curated Gift Shortlist | JVGS Return Gifts Chennai</title>
+  <meta name="description" content="View your recommended return gifts matching your occasion and budget in Chennai. Enquire directly on WhatsApp.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body data-page="results">
+  <!-- Accessibility Skip Link -->
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <!-- Shared Header -->
+  <header id="site-header" class="site-header"></header>
+
+  <!-- Main Content -->
+  <main id="main-content" class="main-content" style="padding-top: var(--space-8);">
+    <div class="container">
+
+      <!-- Status Header -->
+      <div class="card" style="background-color: var(--color-surface); margin-bottom: var(--space-6); padding: var(--space-6);">
+        <div style="display:flex; justify-content:space-between; align-items:flex-start; flex-wrap:wrap; gap:var(--space-4);">
+          <div>
+            <span class="badge badge-gold">✨ Guided Mode: Your Results</span>
+            <h1 style="font-size: var(--font-size-2xl); margin-top: 0.35rem; color: var(--color-text);">
+              Your Handpicked Gift Shortlist
+            </h1>
+            <div id="quiz-summary-chips" class="answer-chips-row">
+              <!-- Dynamically populated chips from user's answers -->
+            </div>
+          </div>
+          <div style="display:flex; gap:var(--space-2); flex-wrap:wrap;">
+            <a href="guided.html" class="btn btn-secondary btn-sm">✏️ Change Answers</a>
+            <a href="browse.html" class="btn btn-outline btn-sm">Exit to Browse Mode</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Action Navigation Controls Bar -->
+      <div class="card" style="margin-bottom: var(--space-6); padding: var(--space-3) var(--space-6); background-color: var(--color-background);">
+        <div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: var(--space-3);">
+          <span style="font-size: var(--font-size-xs); font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em; color: var(--color-muted-text);">
+            Shortlist Controls:
+          </span>
+          <div style="display: flex; flex-wrap: wrap; gap: var(--space-2);">
+            <a href="guided.html" class="btn btn-secondary btn-sm">✏️ Edit Answers</a>
+            <a href="guided.html?action=reset" class="btn btn-secondary btn-sm">↺ Reset Quiz</a>
+            <a href="browse.html" class="btn btn-outline btn-sm">📋 Browse All Gifts</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Shortlist Cards Grid -->
+      <section aria-label="Curated Shortlist Recommendations">
+        <div id="shortlist-grid-container" class="grid-3">
+          <!-- Dynamically populated by app.js from the single product catalogue -->
+        </div>
+      </section>
+
+      <!-- WhatsApp Consultation Banner with Reassurance Note -->
+      <div class="card" style="margin-top: var(--space-10); text-align: center; border: 1.5px solid var(--color-whatsapp); background-color: var(--color-surface);">
+        <span style="font-size: 2rem; display: block; margin-bottom: var(--space-2);">💬</span>
+        <h3 style="font-size: var(--font-size-lg); color: var(--color-text); margin-bottom: var(--space-2);">
+          Ready to Check Stock & Reserve for Your Event Date?
+        </h3>
+        <p style="color: var(--color-muted-text); font-size: var(--font-size-sm); margin: 0 auto var(--space-4); max-width: 600px;">
+          Send your shortlisted items directly to our Chennai team. We'll verify stock availability, dispatch inspection samples, and calculate wholesale bulk discounts.
+        </p>
+        <a id="results-wa-send-btn" href="#" data-wa-enquiry="My Curated Return Gift Shortlist" class="btn btn-whatsapp">
+          💬 Send Shortlist to WhatsApp
+        </a>
+        <p class="wa-reassurance-note" style="margin-top: var(--space-3);">
+          We’ll confirm availability, final pricing, delivery charges, and customization details on WhatsApp.
+        </p>
+      </div>
+
+    </div>
+  </main>
+
+  <!-- Shared Footer -->
+  <footer id="site-footer" class="site-footer"></footer>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
